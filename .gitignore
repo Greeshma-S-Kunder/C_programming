@@ -1,12 +1,7 @@
-# Ignore compiled executables
 *.exe
 *.out
-
-# Ignore precompiled headers and object files
 *.gch
 *.o
 *.obj
-
-# Ignore VS Code or hidden IDE folders if you use them
 .vscode/
 .DS_Store
