@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1787738573 source:c:\users\msis\documents\slist\main.c
+	<stddef.h>
+	<stdint.h>
+	<assert.h>
+	<stdio.h>
+	"slist.h"
+
+1787738660 c:\users\msis\documents\slist\slist.h
+	<stdio.h>
+	<stdint.h>
+
+1787738951 source:c:\users\msis\documents\slist\slist.c
+	<stdlib.h>
+	<stddef.h>
+	<assert.h>
+	<stdio.h>
+	"slist.h"
+
