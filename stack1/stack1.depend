@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1788926189 source:c:\users\msis\documents\stack1\main.c
+	"stack1.h"
+	<assert.h>
+
+1788924792 c:\users\msis\documents\stack1\stack1.h
+	<stdint.h>
+	<stdbool.h>
+	"stack1.h"
+
+1788924720 source:c:\users\msis\documents\stack1\stack1.c
+	<assert.h>
+	<stddef.h>
+	<stdbool.h>
+	"stack1.h"
+
